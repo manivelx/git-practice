@@ -1,26 +1,38 @@
-# ⑂ Git Practice
+<p align="center"><img src="./logo.svg" width="76" alt="Git branching mark" /></p>
 
-A command-first workbook for learning how Git records changes, separates work, and moves code between repositories.
+<h1 align="center">Git, by Doing.</h1>
+<p align="center"><strong>A hands-on workbook for understanding how changes move through Git.</strong></p>
 
-## Work through the exercises
+Learn Git by making changes, inspecting history and deliberately recovering from mistakes. Each exercise is small enough to run in a disposable repository and focused on one operation or workflow.
 
-| Step | Exercise | Main commands |
-|---:|---|---|
-| 01 | [First repository and commit](exercises/01-first-commit.md) | `init`, `add`, `commit`, `log` |
-| 02 | [Branching and merging](exercises/02-branching-and-merging.md) | `branch`, `switch`, `merge` |
-| 03 | [Merge conflicts](exercises/03-merge-conflicts.md) | conflict markers and resolution |
-| 04 | [Undoing changes](exercises/04-undoing-changes.md) | `restore`, `reset`, `revert` |
-| 05 | [Stash and remotes](exercises/05-stash-and-remotes.md) | `stash`, `remote`, `push`, `pull` |
+## The exercise path
 
-## Suggested workflow
+| No. | Build the skill | What you practise |
+|:--:|---|---|
+| 01 | [Create your first repository](exercises/01-first-commit.md) | Initialise, stage, commit and inspect history |
+| 02 | [Work with branches](exercises/02-branching-and-merging.md) | Create branches, switch context and merge work |
+| 03 | [Resolve a conflict](exercises/03-merge-conflicts.md) | Read conflict markers and complete a merge |
+| 04 | [Undo with intent](exercises/04-undoing-changes.md) | Choose between restore, reset and revert |
+| 05 | [Share work](exercises/05-stash-and-remotes.md) | Stash changes and work with remotes |
 
-1. Open the exercise in order.
-2. Use a disposable directory so experiments cannot damage active work.
-3. Run each command yourself and inspect the resulting history or working tree.
-4. Keep the [command cheatsheet](cheatsheet.md) nearby when you need a reminder.
+## A good way to practise
 
-## What this workbook teaches
+1. Open one exercise at a time.
+2. Use a temporary directory, not an active project.
+3. Run every command yourself.
+4. Inspect the working tree and commit history after each step.
+5. Repeat the exercise without looking at the instructions.
 
-By the end, you should be able to create a repository, make and inspect commits, develop on a branch, resolve a conflict, recover from a mistake, and synchronise work with GitHub.
+Keep the [command cheatsheet](cheatsheet.md) nearby when you need a quick reminder.
 
-The repository is intentionally exercise-led: the individual files explain the task and the expected result rather than hiding everything behind one large tutorial.
+## What you should be able to do
+
+Create a repository, make and inspect commits, isolate work on branches, resolve merge conflicts, recover from mistakes and synchronise changes with a remote repository.
+
+## Repository map
+
+- `exercises/` — the five guided exercises.
+- `cheatsheet.md` — concise command reference.
+- `git.txt` — supplementary notes.
+
+This is an exercise-led learning repository. The individual guides explain the task and expected result; there is no single large tutorial to read before getting started.
