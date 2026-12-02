@@ -17,14 +17,12 @@
 ---
 
 <h2 align="center">• how to use this repo •</h2>
-<hr />
 
 1. Work through the files in `exercises/` in order.
 2. Do each exercise in a throwaway folder, not inside this repo, so you can break things safely.
 3. Keep [`cheatsheet.md`](./cheatsheet.md) open for quick lookups.
 
 <h2 align="center">• exercises •</h2>
-<hr />
 
 | # | Topic | Skill |
 |---|---|---|
@@ -35,6 +33,5 @@
 | 5 | [Stash and remotes](./exercises/05-stash-and-remotes.md) | `stash`, `remote`, `push`, `pull` |
 
 <h2 align="center">• goal •</h2>
-<hr />
 
 By the end you should be able to start a repo, work on a feature branch, resolve a conflict, undo a mistake safely and push to GitHub without looking up each command.
