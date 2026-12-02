@@ -17,7 +17,7 @@
 
 ---
 
-A hands-on workbook for learning Git: short exercises, each with the commands to run and what to check afterwards.
+ hands-on workbook for learning Git: short exercises, each with the commands to run and what to check afterwards.
 
 ## How to use this repo
 
