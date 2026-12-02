@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.svg" width="96" height="96" alt="Git branching graph" />
+  <img src="./logo.svg" width="100%" alt="Git, by Doing project banner" />
 </p>
 <h1 align="center">Git, by Doing.</h1>
 <p align="center"><strong>Understand the graph behind every command.</strong></p>
