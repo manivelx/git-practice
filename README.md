@@ -1,28 +1,22 @@
+<h1 align="center">Git Practice</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=Git%20Practice&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=VERSION%20CONTROL%20%C2%B7%20HANDS-ON%20WORKBOOK&descAlignY=70&descSize=14" alt="Git Practice — VERSION CONTROL · HANDS-ON WORKBOOK" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=GIT%20%20%C2%B7%20%20GITHUB%20%20%C2%B7%20%20VERSION-CONTROL" alt="git, github, version-control" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
-  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
-  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=Git%20Practice&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=VERSION%20CONTROL%20%C2%B7%20HANDS-ON%20WORKBOOK&descAlignY=70&descSize=14" alt="Git Practice — VERSION CONTROL · HANDS-ON WORKBOOK" width="100%" />
+  <img src="https://img.shields.io/badge/GIT-171717?style=for-the-badge&labelColor=E53935" alt="git" />
+  <img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&labelColor=E53935" alt="github" />
+  <img src="https://img.shields.io/badge/VERSION-CONTROL-171717?style=for-the-badge&labelColor=E53935" alt="version-control" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
-  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
-  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
 </p>
 
 ---
 
-A hands-on workbook for learning Git: short exercises, each with the commands to run and what to check afterwards.
+hands-on workbook for learning Git: short exercises, each with the commands to run and what to check afterwards.
 
 ## How to use this repo
 
