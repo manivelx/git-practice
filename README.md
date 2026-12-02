@@ -1,11 +1,10 @@
 <h1 align="center">Git, by Doing.</h1>
 <p align="center"><strong>Understand the graph behind every command.</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&labelColor=20232a&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&labelColor=20232a&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Version_Control-64748B?style=for-the-badge&labelColor=20232a" alt="Version Control" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&labelColor=20232a&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&labelColor=20232a&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Version_Control-64748B?style=flat-square&labelColor=20232a" alt="Version Control" />
 </p>
-
 
 An exercise-led Git workbook. Five short guides take you from your first commit through branching, conflict resolution, safe undo and working with remotes.
 ## The exercise path
