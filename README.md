@@ -1,10 +1,12 @@
-<p align="center"><img src="./logo.svg" width="76" alt="Git branching mark" /></p>
-
+<p align="center"><img src="./logo.svg" width="54" alt="Git, by Doing. symbol" /></p>
 <h1 align="center">Git, by Doing.</h1>
-<p align="center"><strong>A hands-on workbook for understanding how changes move through Git.</strong></p>
+<p align="center"><strong>Understand the graph behind every command.</strong></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&labelColor=171717" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&labelColor=171717" alt="GitHub" />
+</p>
 
-Learn Git by making changes, inspecting history and deliberately recovering from mistakes. Each exercise is small enough to run in a disposable repository and focused on one operation or workflow.
-
+An exercise-led Git workbook. Five short guides take you from your first commit through branching, conflict resolution, safe undo and working with remotes.
 ## The exercise path
 
 | No. | Build the skill | What you practise |
