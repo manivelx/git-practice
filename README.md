@@ -1,14 +1,11 @@
-<h1 align="center">Git Practice</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=900&lines=GIT%20%20%C2%B7%20%20GITHUB%20%20%C2%B7%20%20BRANCHING%20%20%C2%B7%20%20MERGING" alt="GIT, GITHUB, BRANCHING, MERGING" />
+  <img src="./readme-banner.svg" alt="Git Practice — BRANCH · COMMIT · MERGE · COLLABORATE" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GIT-171717?style=for-the-badge&labelColor=2F81F7" alt="GIT" />
-  <img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&labelColor=2F81F7" alt="GITHUB" />
-  <img src="https://img.shields.io/badge/BRANCHING-171717?style=for-the-badge&labelColor=2F81F7" alt="BRANCHING" />
-  <img src="https://img.shields.io/badge/MERGING-171717?style=for-the-badge&labelColor=2F81F7" alt="MERGING" />
+  <img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&labelColor=2F81F7" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&labelColor=2F81F7" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Version_Control-171717?style=for-the-badge&labelColor=2F81F7" alt="Version Control" />
 </p>
 
 <p align="center">
