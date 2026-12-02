@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="./readme-banner.svg" alt="Git Practice — BRANCH · COMMIT · MERGE · COLLABORATE" width="100%" />
+  <img src="./readme-banner.svg" alt="Git Practice — BRANCHES · MERGE CONFLICTS · SAFE UNDO · REMOTES" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&labelColor=2F81F7" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&labelColor=2F81F7" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Version_Control-171717?style=for-the-badge&labelColor=2F81F7" alt="Version Control" />
+  <img src="https://img.shields.io/badge/Git_CLI-2F81F7?style=for-the-badge&labelColor=171717" alt="Git CLI" />
+  <img src="https://img.shields.io/badge/Branch_%26_Merge-F59E0B?style=for-the-badge&labelColor=171717" alt="Branch &amp; Merge" />
+  <img src="https://img.shields.io/badge/Conflict_Resolution-7DD3FC?style=for-the-badge&labelColor=171717" alt="Conflict Resolution" />
+  <img src="https://img.shields.io/badge/Safe_Undo-A78BFA?style=for-the-badge&labelColor=171717" alt="Safe Undo" />
 </p>
 
 <p align="center">
